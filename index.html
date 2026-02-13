@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tugas Wesbite<</title>
+     <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="navbar">
+    <div class="brand">
+      <span class="logo">🌐</span>
+      <h1>Aldea Phalosa</h1>
+    </div>
+    <ul class="menu">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Profile</a></li>
+      <li><a href="#">Portfolio</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-text">
+      <h2 id="welcome">Welcome To Aldea Phalosa Website</h2>
+      <p>SMK BINA RAHAYU</p>
+      <button onclick="scrollToMessage()">Send Message</button>
+    </div>
+  </section>
+
+  <!-- Headquarters -->
+  <section class="hq">
+    <h2>Our Headquarters</h2>
+    <div class="hq-container">
+      <div class="card">
+        <div class="avatar"></div>
+        <h4>Jakarta</h4>
+      </div>
+      <div class="card">
+        <div class="avatar"></div>
+        <h4>Bandung</h4>
+      </div>
+      <div class="card">
+        <div class="avatar"></div>
+        <h4>Surabaya</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- Message -->
+  <section class="message" id="messageSection">
+    <h2>Contact Us</h2>
+    <div class="message-wrapper">
+
+      <form id="form">
+        <input type="text" id="name" placeholder="Nama" required>
+        <input type="date" id="birth" required>
+
+        <div class="gender">
+          <label><input type="radio" name="gender" value="Laki-Laki" required> Laki-Laki</label>
+          <label><input type="radio" name="gender" value="Perempuan"> Perempuan</label>
+        </div>
+
+        <textarea id="msg" placeholder="Tulis pesan..." required></textarea>
+        <button type="submit">Kirim</button>
+      </form>
+
+      <div class="output" id="output">
+        <h4>Hasil Input</h4>
+        <p>Belum ada data...</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Aldea Phalosa | Created by You</p>
+  </footer>
+
+
+   <script src="js/script.js"></script>
+</body>
+</html>
